@@ -1,29 +1,33 @@
-# 1. Creating a mod folder
-To create our mod we first need to create a template mod folder from which to build our mod from. To do this head to the ``Main Menu`` and press the ``8 Key``.
-Now inside of the Mod Template Menu set the name of the folder, title, description and if to make your mod run globally and hit the ``Create Folder`` button. An error popup will appear if the folder name is invalid or if the folder already exists.
+# 1. Creating a Mod Folder
+
+Before we can start working on our mod, it's essential to create a mod folder that will serve as the foundation for our project. To do this, navigate to the ``Main Menu`` and press the ``7 Key``.
+
+Inside the Mod Template Menu, provide a name for your folder, set a title, add a description, and decide whether you want your mod to run globally. Once you've filled in these details, click the ``Create Folder`` button. If you've entered an invalid folder name or if the folder already exists, an error popup will notify you.
+
+Afterward, you can return to the Main Menu by pressing the "Escape Key."
 
 ![image](https://github.com/MaybeMaru/Maru-Funkin/assets/97055307/9e23bc7f-d748-4251-9fe4-c7ded1b9253c)
 
 ***
 
-# 2. Adding songs and weeks
-## 2.1. Unlockable weeks
-## 2.2. Custom difficulties
-## 2.3. Song scripts
+# 2. Adding Songs and Weeks
+## 2.1. Unlockable Weeks
+## 2.2. Custom Difficulties
+## 2.3. Song Scripts
 
 ***
 
-# 3. Adding characters
-## 3.1. Character scripts
+# 3. Adding Characters
+## 3.1. Character Scripts
 
 ***
 
-# 4. Adding stages
-## 4.1. Stage scripts
+# 4. Adding Stages
+## 4.1. Stage Scripts
 
 ***
 
-# 5. Extra scripts
-## 5.1. Global scripts
+# 5. Extra Scripts
+## 5.1. Global Scripts
 
 ***
