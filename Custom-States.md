@@ -1,9 +1,17 @@
+## NOTE
+If you dont want to add an escape key to your custom state, as an emergency exit you can press ``F4`` <br />
+You can also press ``F5`` to restart the custom state to see any new changes
+
+
+***
+
+
 # 1. Where To Create A Custom State
 
 To create a custom state on Hscript, first create your hx state file on ``data/scripts/customStates``
 For this example, lets create a simple state with a ``FlxSprite`` of a funny floating cat, we will call it ``keoiki.hx``
 
-***
+<br />
 
 ![image](https://github.com/MaybeMaru/Maru-Funkin/assets/97055307/661f31f9-7dfa-47d0-a0ab-e43c3920279e)
 
@@ -67,8 +75,23 @@ function update(elapsed) {
 
 Now that we have created our custom State, open up any song, skin, global, etc... script and write the following code:
 ```haxe
-switchCustomState("keoiki", true); // First value is the custom state name, second value is if to skip the transition
+switchCustomState("keoiki", false); // First value is the custom state name, second value is if to skip the transition
 ```
 
+Heres the final result:
+
+<br />
+
+![image](https://github.com/MaybeMaru/Maru-Funkin/assets/97055307/e87b4bd9-d701-4c6b-8f17-0cb2f98054df)
 
 # 4. How To Override A Hardcoded State
+
+Its quite easy to override a hardcoded state with a custom state. All you need to do is create a state script in for example ``data/scripts/states/menus/MainMenuState/``.
+
+To replace the state just switch to the custom state as soon as the hardcoded state starts, like so:
+
+```haxe
+function stateCreate() {
+    switchCustomState("keoiki", false);
+}
+```
