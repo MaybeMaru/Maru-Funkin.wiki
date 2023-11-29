@@ -40,10 +40,6 @@ function beatHit(curBeat) {
 function sectionHit(curSection) {
     super_sectionHit(curSection);
 }
-
-function destroy() {
-    super_destroy();
-}
 ```
 
 ***
@@ -86,7 +82,7 @@ Heres the final result:
 
 # 4. How To Override A Hardcoded State
 
-Its quite easy to override a hardcoded state with a custom state. All you need to do is create a state script in for example ``data/scripts/states/menus/MainMenuState/``.
+Its quite easy to override a hardcoded state with a custom state. All you need to do is create a state script in for example ``data/scripts/state/menus/MainMenuState/``.
 
 To replace the state just switch to the custom state as soon as the hardcoded state starts, like so:
 
