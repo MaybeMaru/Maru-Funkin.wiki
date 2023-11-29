@@ -39,4 +39,4 @@ function destroy() {
 ```
 
 # 3. How To Enter A Custom State 
-# 4. How To Override An Hardcoded State
+# 4. How To Override A Hardcoded State
