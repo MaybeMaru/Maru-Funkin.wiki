@@ -88,6 +88,6 @@ To replace the state just switch to the custom state as soon as the hardcoded st
 
 ```haxe
 function stateCreate() {
-    switchCustomState("keoiki", false);
+    switchCustomState("keoiki", true);
 }
 ```
