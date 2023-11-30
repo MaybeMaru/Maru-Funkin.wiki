@@ -8,8 +8,8 @@ You can also press ``F5`` to restart the custom state to see any new changes
 
 # 1. Where To Create A Custom State
 
-To create a custom state on Hscript, first create your hx state file on ``data/scripts/customStates``
-For this example, lets create a simple state with a ``FlxSprite`` of a funny floating cat, we will call it ``keoiki.hx``
+To create a custom state in Hscript, start by creating your Haxe state file in the ``data/scripts/customStates`` directory. <br />
+As an example, let's create a simple state named ``keoiki.hx`` with a funny floating cat using a ``FlxSprite``.
 
 <br />
 
@@ -17,8 +17,8 @@ For this example, lets create a simple state with a ``FlxSprite`` of a funny flo
 
 # 2. How To Code A Custom State
 
-For custom states you can use this simple custom state template script.
-Remember to call the ``super_`` of each function as you would in haxe source coding.
+For custom states, you can use the following template script. <br />
+Ensure to call the ``super_`` function for each method, as you would in Haxe source coding.
 
 ```haxe
 function create() {
@@ -82,9 +82,8 @@ Heres the final result:
 
 # 4. How To Override A Hardcoded State
 
-Its quite easy to override a hardcoded state with a custom state. All you need to do is create a state script in for example ``data/scripts/state/menus/MainMenuState/``.
-
-To replace the state just switch to the custom state as soon as the hardcoded state starts, like so:
+To override a hardcoded state with a custom state, create a state script in, for example, ``data/scripts/state/menus/MainMenuState/``. <br />
+And replace the state by switching to the custom state as soon as the hardcoded state starts, like so:
 
 ```haxe
 function stateCreate() {
