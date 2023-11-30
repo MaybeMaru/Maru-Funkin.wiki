@@ -80,8 +80,7 @@ Heres the final result:
 
 # 4. How To Override A Hardcoded State
 
-To override a hardcoded state with a custom state, create a state script in, for example, ``data/scripts/state/menus/MainMenuState/``. <br />
-And replace the state by switching to the custom state as soon as the hardcoded state starts, like so:
+To override a hardcoded state with a custom state, create a state script in, for example, ``data/scripts/state/menus/MainMenuState/``. And replace the state by switching to the custom state as soon as the hardcoded state starts, like so:
 
 ```haxe
 function stateCreate() {
