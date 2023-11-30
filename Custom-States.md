@@ -42,8 +42,6 @@ function sectionHit(curSection) {
 }
 ```
 
-***
-
 For example, my custom state will look like this:
 
 ```haxe
