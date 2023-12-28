@@ -69,7 +69,8 @@ function update(elapsed) {
 
 Now that we have created our custom State, open up any song, skin, global, etc... script and write the following code:
 ```haxe
-switchCustomState("keoiki", false); // First value is the custom state name, second value is if to skip the transition
+// First value is the custom state name, second and third values are to skip the transition open and close animations 
+switchCustomState("keoiki", false, false);
 ```
 
 Heres the final result:
@@ -84,6 +85,6 @@ To override a hardcoded state with a custom state, create a state script in, for
 
 ```haxe
 function stateCreate() {
-    switchCustomState("keoiki", true);
+    switchCustomState("keoiki", true, false);
 }
 ```
