@@ -1,8 +1,9 @@
-# 1 Event Basics
+# 1. Event Basics
 
-Before we start you should get too used to how events work in the engine  
-the engine's event system consists of a dropdown menu where you can pick the event that you want and each event has a page determined by the `event json` to change the events values  
-once a event is ran it uses the inputted values by the user to run the function `eventHit`  
+In the engine's chart editor you can select and place down events from the ``Events`` tab. <br />
+Here you can select any event from the drop down, as well as edit the values of the current selected event. <br />
+In-game the events will be called periodically, calling ``eventHit`` on the event's script and other running scripts with the event data.
+To create these events a ``json`` file for each must be made in the ``data/events/`` folder, optionally accompanied by a ``hx`` script file that will be ran if the event is used in-game.
 
 # 2. Event Json
 
@@ -21,8 +22,8 @@ Make sure to have it detailed and formatted to tell the user exactly what the ev
 
 ## 2.2 Event Values (``values``)
 
-this is a array that modifies the event page  
-any value that you put here will be the default value for the  
+This is the array used to create the UI elements on the event tab.
+Any value added here will be set as the default on the ``Chart Editor``.
 
 ### 2.2.1 Event Value Types
 
@@ -66,8 +67,8 @@ any value that you put here will be the default value for the
 
 ## 2.3 Event Image (``image``)
 
-This is the image used by the `ChartEditor` as a icon for the event this defaults to `"blankEvent"` and looks in `images\events` for the assets  
-The image size should be 40x40
+This is the image used by the `ChartEditor` as a icon for the event this defaults to `"blankEvent"` and looks in `images\events` for the assets. 
+The image size should be 40x40.
 
 # 3. Event Script
 
