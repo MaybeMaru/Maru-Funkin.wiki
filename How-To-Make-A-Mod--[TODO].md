@@ -24,9 +24,7 @@ Afterward, you can return to the Main Menu by pressing the "Escape Key."
 
 ***
 
-# 4. Adding Stages
-## 4.1. Stage Scripts
-
+# 4. [Adding Stages](https://github.com/MaybeMaru/Maru-Funkin/wiki/Custom-Stages)
 ***
 
 # 5. Extra Scripts
